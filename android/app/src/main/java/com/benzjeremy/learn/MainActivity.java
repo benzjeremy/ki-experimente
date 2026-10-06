@@ -978,7 +978,7 @@ public class MainActivity extends Activity implements View.OnClickListener, Time
                 "100% Offline & Absolute Privatsphäre:\n• Keine Internet-Berechtigung: Im Android-Manifest ist absichtlich keine INTERNET-Permission deklariert. Ein Senden oder Empfangen von Daten ist technisch unmöglich.\n• Null Tracking, Null SDKs: Keine Analytics, kein Firebase, keine Werbe-IDs.\n• Lokale Speicherung: Alle Fortschritte und Erinnerungen verbleiben exklusiv auf Ihrem Gerät.\n• Betroffenenrechte nach Art. 15–21 DSGVO: Werden durch 100% lokale Speicherung gewahrt; durch Deinstallation oder App-Daten löschen rückstandslos entfernbar.");
 
         addInlineLegalBlock(infoCard, "3. Kontakt & Lizenz (GPL-3.0)",
-                "E-Mail: benzjeremy@pm.me (Reaktionszeit < 48 Std.)\nLizenziert unter GNU General Public License v3.0 (GPL-3.0).\nQuellcode: https://github.com/benzjeremy/learn");
+                "E-Mail: benzjeremy@pm.me (Reaktionszeit < 48 Std.)\nLizenziert unter GNU General Public License v3.0 (GPL-3.0).\nQuellcode: https://github.com/benzjeremy/studyloop");
 
         contentContainer.addView(infoCard);
     }
@@ -1016,7 +1016,7 @@ public class MainActivity extends Activity implements View.OnClickListener, Time
                 "E-Mail: benzjeremy@pm.me\nSicherheitsmeldungen: Koordinierte Schwachstellenmeldungen werden binnen 48 Stunden beantwortet.");
 
         addLegalCardToContainer(layout, "4. Freie Software Lizenz (GNU GPL-3.0)",
-                "Diese Anwendung ist freie Open-Source-Software unter der GNU General Public License v3.0 (GPL-3.0).\nSie dürfen den Code studieren, verändern, forken und frei weiterverbreiten.\nQuellcode: https://github.com/benzjeremy/learn");
+                "Diese Anwendung ist freie Open-Source-Software unter der GNU General Public License v3.0 (GPL-3.0).\nSie dürfen den Code studieren, verändern, forken und frei weiterverbreiten.\nQuellcode: https://github.com/benzjeremy/studyloop");
 
         sv.addView(layout);
 

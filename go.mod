@@ -1,4 +1,4 @@
-module github.com/benzjeremy/learn
+module github.com/benzjeremy/studyloop
 
 go 1.27.1
 

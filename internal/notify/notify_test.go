@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/benzjeremy/learn/internal/domain"
+	"github.com/benzjeremy/studyloop/internal/domain"
 )
 
 func TestDailyReminderCheck(t *testing.T) {

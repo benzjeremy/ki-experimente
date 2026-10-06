@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/benzjeremy/learn/internal/domain"
+	"github.com/benzjeremy/studyloop/internal/domain"
 	_ "modernc.org/sqlite"
 )
 

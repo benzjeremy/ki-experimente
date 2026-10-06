@@ -9,7 +9,7 @@ import (
     "strconv"
     "strings"
 
-    "github.com/benzjeremy/learn/internal/domain"
+    "github.com/benzjeremy/studyloop/internal/domain"
 )
 
 // QueryRequest represents a minimal request payload for the tutor service.

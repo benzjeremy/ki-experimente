@@ -6,7 +6,7 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/benzjeremy/learn/internal/domain"
+	"github.com/benzjeremy/studyloop/internal/domain"
 )
 
 // NotificationService handles purely local notification triggers.

@@ -7,9 +7,9 @@ import (
     "path/filepath"
     "time"
 
-    "github.com/benzjeremy/learn/internal/notify"
-    "github.com/benzjeremy/learn/internal/storage"
-    "github.com/benzjeremy/learn/internal/ui"
+    "github.com/benzjeremy/studyloop/internal/notify"
+    "github.com/benzjeremy/studyloop/internal/storage"
+    "github.com/benzjeremy/studyloop/internal/ui"
 )
 
 const (
