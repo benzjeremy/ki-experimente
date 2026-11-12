@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novacord – Next-Gen Discord Engine & Self-Hosted Runner</title>
+  <meta name="description" content="Vollständig dezentraler, Open-Source Discord Bot mit automatischer Server-Einrichtung, 24/7 Temp-Voice, interaktiver Verifizierung, Casino und lokaler P2P-App-Kopplung.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: { 400: '#7289da', 500: '#5865F2', 600: '#4752C4' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #080c14; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .glass { background: rgba(15, 23, 42, 0.65); backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.08); }
+    .gradient-text { background: linear-gradient(135deg, #a5b4fc 0%, #6366f1 50%, #818cf8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  </style>
+</head>
+<body class="text-slate-100 min-h-screen flex flex-col antialiased">
+
+  <!-- Navigation -->
+  <nav class="border-b border-slate-800/80 glass sticky top-0 z-50 px-6 py-4 flex items-center justify-between max-w-7xl mx-auto w-full">
+    <div class="flex items-center space-x-3">
+      <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-500 to-indigo-400 flex items-center justify-center font-bold text-lg shadow-lg shadow-brand-500/25">
+        N
+      </div>
+      <div>
+        <span class="font-bold text-lg tracking-wide">Novacord</span>
+        <span class="text-xs text-slate-500 block">by Jeremy Benz</span>
+      </div>
+    </div>
+    <div class="flex items-center space-x-4">
+      <a href="#features" class="text-sm text-slate-400 hover:text-white transition hidden sm:inline">Features</a>
+      <a href="#architecture" class="text-sm text-slate-400 hover:text-white transition hidden sm:inline">Architektur</a>
+      <a href="https://github.com/benzjeremy" target="_blank" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">GitHub</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="py-20 px-6 max-w-5xl mx-auto text-center flex flex-col items-center">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-400 border border-brand-500/20 mb-6">
+      <span class="w-2 h-2 rounded-full bg-brand-400 animate-pulse"></span>
+      v1.0 Internal Testing & Preview
+    </div>
+    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6">
+      Dein Discord-Server.<br>
+      <span class="gradient-text">Vollautomatisiert & Dezentral.</span>
+    </h1>
+    <p class="text-slate-400 text-base sm:text-lg max-w-2xl mb-10 leading-relaxed">
+      Keine teuren Premium-Abos, keine Werbe-Checkins und kein Cloud-Datenzugriff. 
+      Novacord läuft standalone auf deinem Handy, PC oder Server mit lokaler P2P-Kopplung.
+    </p>
+    <div class="flex flex-wrap gap-4 justify-center">
+      <div class="glass px-6 py-3.5 rounded-2xl flex items-center gap-3 border border-slate-800">
+        <span class="text-xl">📱</span>
+        <div class="text-left">
+          <div class="text-xs text-slate-400">Mobile & Desktop App</div>
+          <div class="text-sm font-semibold text-slate-200">Release v1.0 coming soon</div>
+        </div>
+      </div>
+      <div class="glass px-6 py-3.5 rounded-2xl flex items-center gap-3 border border-slate-800">
+        <span class="text-xl">⚡</span>
+        <div class="text-left">
+          <div class="text-xs text-slate-400">Engine Core</div>
+          <div class="text-sm font-semibold text-emerald-400">Go + SQLite (Verifiziert)</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Features Grid -->
+  <section id="features" class="py-16 px-6 max-w-6xl mx-auto w-full">
+    <h2 class="text-center text-xs font-semibold uppercase tracking-widest text-slate-400 mb-10">Kern-Funktionen</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Feature 1 -->
+      <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-400 flex items-center justify-center text-2xl mb-4 border border-brand-500/20">
+            🪄
+          </div>
+          <h3 class="text-lg font-bold mb-2">Automatischer Server-Builder</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Ein Befehl (<code class="text-indigo-400 font-mono">/einrichten</code>) baut in Sekunden die komplette Server-Architektur auf: Info-Hub, Dev-Zonen, Community-Räume und Rollen.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-2xl mb-4 border border-emerald-500/20">
+            🎧
+          </div>
+          <h3 class="text-lg font-bold mb-2">24/7 Temp-Voice Engine</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Dynamisches <em>„Join to Create“</em>. Mitglieder betreten den Hub, erhalten sofort ihren persönlichen Sprachkanal und der Bot räumt ihn automatisch wieder auf.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 3 -->
+      <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-2xl mb-4 border border-amber-500/20">
+            🎰
+          </div>
+          <h3 class="text-lg font-bold mb-2">Casino & Economy Suite</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Vollwertige Minispiele (<code class="text-amber-400 font-mono">/slots</code>, <code class="text-amber-400 font-mono">/coinflip</code>, <code class="text-amber-400 font-mono">/dice</code>) mit lokaler SQLite-Persistenz und täglichen Belohnungen.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 4 -->
+      <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-2xl mb-4 border border-purple-500/20">
+            🛡️
+          </div>
+          <h3 class="text-lg font-bold mb-2">Button-Verifizierung & Auto-Rollen</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Interaktiver Verifizierungs-Button im <code class="text-purple-400 font-mono">#verify</code>-Kanal schützt vor Raids. Neue Bots erhalten automatisch die isolierte Bot-Rolle.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 5 -->
+      <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-2xl mb-4 border border-sky-500/20">
+            📶
+          </div>
+          <h3 class="text-lg font-bold mb-2">Lokale P2P-Kopplung</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Keine fremden Server. Die Handy- und Desktop-App verbindet sich via sicherem Pairing-PIN direkt über dein lokales WLAN oder VPN mit dem laufenden Runner.
+          </p>
+        </div>
+      </div>
+
+      <!-- Feature 6 -->
+      <div class="glass p-6 rounded-2xl flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center text-2xl mb-4 border border-rose-500/20">
+            🚀
+          </div>
+          <h3 class="text-lg font-bold mb-2">Zero-Bloat Performance</h3>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Gebaut in modernem Go. Verbraucht im Standby unter 20 MB RAM und minimale CPU-Zyklen. Perfekt für 24/7-Betrieb auf Smartphones oder Einplatinencomputern.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Architecture Notice -->
+  <section id="architecture" class="py-12 px-6 max-w-4xl mx-auto w-full">
+    <div class="glass p-8 rounded-3xl border border-slate-800 text-center">
+      <h3 class="text-xl font-bold mb-3">Status: Interne Qualitäts- & Zertifizierungsphase</h3>
+      <p class="text-sm text-slate-400 max-w-xl mx-auto leading-relaxed mb-6">
+        Die Kern-Engine ist lokal fertiggestellt und verifiziert. Die offiziellen App-Builds (APK für myfdroid und Desktop-Binaries) werden nach Abschluss der finalen End-to-End-Tests als <strong>v1.0</strong> freigegeben.
+      </p>
+      <span class="inline-block px-4 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs font-mono text-slate-300">
+        git: main (local-verified) · targets: Android / Linux / PC
+      </span>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-auto border-t border-slate-800/80 py-8 px-6 text-center text-xs text-slate-500">
+    <p>© 2026 Novacord by Jeremy Benz · Hosted on Cloudflare Pages (benzjeremy.pp.ua)</p>
+  </footer>
+
+</body>
+</html>

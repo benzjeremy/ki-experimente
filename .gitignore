@@ -1,0 +1,15 @@
+# Binaries and build artifacts
+/bin/
+/novacord
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Local databases and keys
+*.db
+*.db-shm
+*.db-wal
+*.db.key
