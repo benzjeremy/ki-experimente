@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wetter</string>
+    <string name="apparent_temp">Gefühlt</string>
+    <string name="auto_refresh">Automatische Aktualisierung</string>
+    <string name="auto_refresh_set">Intervall eingestellt auf: </string>
+    <string name="cloud_cover">Bewölkung</string>
+    <string name="current_weather">Aktuelle Wetterlage</string>
+    <string name="daily_forecast">7-Tage-Vorhersage</string>
+    <string name="error_network">Wetterdaten konnten nicht abgerufen werden.</string>
+    <string name="hourly_forecast">24-Stunden-Verlauf</string>
+    <string name="humidity">Luftfeuchte</string>
+    <string name="legal_and_privacy">⚖️ Rechtliches &amp; Datenschutz</string>
+    <string name="legal_contact_content">Für Fragen zur App und zum Datenschutz: info@benzjeremy.pp.ua. Weitere Informationen: https://benzjeremy.pp.ua/datenschutz/</string>
+    <string name="legal_contact_heading">Kontakt</string>
+    <string name="legal_dialog_title">Rechtliche Hinweise &amp; Datenschutz</string>
+    <string name="legal_impressum_content">Jeremy Benz, Rimbergstr. 57, 57258 Freudenberg, Deutschland. Aktuelles Impressum: https://benzjeremy.pp.ua/impressum/</string>
+    <string name="legal_impressum_heading">Anbieter</string>
+    <string name="legal_license_content">Lizenziert unter der GNU General Public License v3.0 (GNU GPL-3.0). Jeder darf diese Software studieren, verändern und weiterverbreiten.\nQuellcode: https://github.com/benzjeremy/wetter-site</string>
+    <string name="legal_license_heading">4. Freie Software Lizenz (GPL-3.0)</string>
+    <string name="legal_privacy_content">Bei der Ortssuche erhält Open-Meteo den Suchbegriff. Für Vorhersagen sendet die App die Koordinaten des gewählten Orts. Dabei erhält Open-Meteo die IP-Adresse des Anschlusses. Auch das Widget kann Daten im eingestellten Intervall abrufen. Die App verwendet kein GPS. Favoriten, Ort, Einstellungen und die letzte Vorhersage speichert sie auf dem Gerät. Entferne diese Daten über die Android-App-Einstellungen. Hinweise des Anbieters: https://open-meteo.com/en/terms</string>
+    <string name="legal_privacy_heading">Datenverarbeitung</string>
+    <string name="loading">Lade Wetterdaten...</string>
+    <string name="no_results">Keine Orte gefunden.</string>
+    <string name="offline_cached">Stand: Cache / offline</string>
+    <string name="open_source_info">100% Freie Open-Source Software (GPL-3.0) • Kein GPS • Keine Tracker • Keine Werbung.</string>
+    <string name="pressure">Luftdruck</string>
+    <string name="pv_power">Aktuelle PV-Leistung</string>
+    <string name="pv_today">Tagesertrag (5 kWp)</string>
+    <string name="refresh">Aktualisieren</string>
+    <string name="refresh_15m">Alle 15 Minuten (Viertelstündlich)</string>
+    <string name="refresh_30m">Alle 30 Minuten (Halbstündlich)</string>
+    <string name="refresh_60m">Jede Stunde (Stündlich)</string>
+    <string name="refresh_off">Aus (Nur manuell)</string>
+    <string name="search_hint">Ort suchen (z. B. Siegen, Dortmund, Berlin)...</string>
+    <string name="search_title">Ort suchen</string>
+    <string name="settings">Einstellungen</string>
+    <string name="solar_pv">☀️ Solar-PV Prognose</string>
+    <string name="unit">Einheit</string>
+    <string name="widget_name">Wetter &amp; Solar Widget</string>
+    <string name="widget_tip">💡 Tipp: Füge das Wetter-Widget zu deinem Startbildschirm hinzu für Live-Wetter auf einen Blick!</string>
+    <string name="wind">Wind</string>
+    <string name="source_open_meteo">Open-Meteo</string>
+
+    <!-- Neu: Feature 1 - Favoriten-Verwaltung -->
+    <string name="favorites">Favoriten</string>
+    <string name="add_to_favorites">Ort als Favorit speichern</string>
+    <string name="remove_from_favorites">Aus Favoriten entfernen</string>
+    <string name="favorite_added">Als Favorit gespeichert</string>
+    <string name="favorite_removed">Aus Favoriten entfernt</string>
+    <string name="manage_favorites">Favoriten verwalten</string>
+    <string name="quick_cities_label">Schnellauswahl</string>
+    <string name="no_favorites_yet">Keine weiteren Favoriten vorhanden.</string>
+
+    <!-- Neu: Feature 2 - Intelligente Wetter-Warnungen -->
+    <string name="weather_alerts">Wetterhinweise &amp; Warnungen</string>
+    <string name="calm_weather">Ruhige Wetterlage</string>
+    <string name="no_alerts_desc">Keine extremen Unwetterwarnungen gemeldet.</string>
+    <string name="frost_warning">Frost- &amp; Glättewarnung</string>
+    <string name="wind_warning">Sturm- &amp; Starkwindwarnung</string>
+    <string name="rain_warning">Starkregen-Warnung</string>
+    <string name="storm_warning">Gewitter- &amp; Unwetterwarnung</string>
+    <string name="heat_warning">Hitze- &amp; UV-Warnung</string>
+
+    <!-- Neu: Feature 3 - Sonne & Astronomie Dashboard -->
+    <string name="sun_and_astronomy">Sonne &amp; Astronomie</string>
+    <string name="sunrise">Sonnenaufgang</string>
+    <string name="sunset">Sonnenuntergang</string>
+    <string name="daylight_duration">Tageslänge</string>
+    <string name="solar_radiation">Max. Solarstrahlung</string>
+    <string name="precipitation_label">Niederschlag</string>
+    <string name="tab_today">Heute</string>
+    <string name="tab_week">Woche</string>
+    <string name="tab_sun">Sonne</string>
+</resources>
