@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="studio-token" content="{{STUDIO_TOKEN}}">
+  <title>Novacord Studio</title>
+  <style>{{CSS_CONTENT}}</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <div class="app">
+    <aside class="sidebar" aria-label="Hauptnavigation">
+      <a class="brand" href="#builder" aria-label="Novacord Startseite"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 25V7h5l10 12V7h5v18h-5L11 13v12z" fill="currentColor"/></svg><span>novacord<span class="brand-sub">Studio</span></span></a>
+      <div class="workspace-picker">
+        <span class="workspace-avatar" data-icon="server"></span>
+        <div><label for="guildPicker">Arbeitsbereich</label><select id="guildPicker"><option value="local">Lokaler Entwurf</option></select></div>
+      </div>
+      <nav>
+        <p class="nav-label">Server</p>
+        <a href="#builder" class="nav-link active" data-page="builder"><span data-icon="workflow"></span>Server einrichten</a>
+        <a href="#modules" class="nav-link" data-page="modules"><span data-icon="grid"></span>Module</a>
+        <p class="nav-label nav-gap">Anwendung</p>
+        <a href="#settings" class="nav-link" data-page="settings"><span data-icon="settings"></span>Bot-Verbindung</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="connection"><span class="status-dot" id="connectionDot"></span><div><strong id="connectionText">Verbindung wird geprüft</strong><span id="connectionSub">Novacord Engine</span></div></div>
+        <button class="text-button" data-action="refresh"><span data-icon="refresh"></span>Status aktualisieren</button>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" data-action="menu" aria-label="Navigation öffnen" aria-expanded="false"><span data-icon="menu"></span></button>
+        <div class="breadcrumb"><span id="workspaceName">Lokaler Entwurf</span><span class="crumb-separator">/</span><strong id="breadcrumbTitle">Server einrichten</strong></div>
+        <span class="local-label"><span data-icon="monitor"></span>Lokal auf diesem Gerät</span>
+      </header>
+
+      <section id="page-builder" class="page builder-page">
+        <div class="page-heading">
+          <div><h1>Server-Designer</h1><p>Die Struktur deiner Community. Kanäle und Rollen direkt bearbeiten.</p></div>
+          <div class="heading-actions"><button class="button" data-action="preview"><span data-icon="eye"></span>Vorschau</button><button class="button" id="saveDraft" data-action="save"><span data-icon="save"></span>Speichern</button><button class="button primary" id="deployButton" data-action="deploy" disabled>Auf Discord anwenden<span data-icon="arrow"></span></button></div>
+        </div>
+        <div class="editor" id="editor">
+          <div class="editor-toolbar">
+            <div class="editor-title"><span data-icon="workflow"></span><input id="draftName" aria-label="Name des Entwurfs" maxlength="80" value="Community-Vorlage"><span id="draftState" class="draft-label">Vorlage</span></div>
+            <div class="toolbar-actions">
+              <div class="segmented" aria-label="Ansicht"><button data-action="flow" class="selected" aria-pressed="true">Canvas</button><button data-action="list" aria-pressed="false">Liste</button></div>
+              <button class="button add-button" id="addButton" data-action="add-menu" aria-expanded="false"><span data-icon="plus"></span>Hinzufügen</button>
+            </div>
+          </div>
+          <div class="editor-body">
+            <div id="canvas" class="canvas" tabindex="0" aria-label="Server-Ablauf. Freie Fläche zum Verschieben ziehen. Bausteine per Klick bearbeiten.">
+              <div id="world" class="world"><svg id="connections" class="connections" aria-hidden="true"></svg><div id="nodes"></div></div>
+              <div id="emptyCanvas" class="empty-canvas" hidden><span data-icon="workflow"></span><h2>Hier beginnt dein Server.</h2><p>Lege eine Kategorie an oder starte mit der Community-Vorlage.</p><div><button class="button primary" data-action="template">Vorlage laden</button><button class="button" data-action="add-category">Kategorie hinzufügen</button></div></div>
+            </div>
+            <div id="listView" class="list-view" hidden></div>
+            <div class="canvas-controls" id="canvasControls">
+              <button class="icon-button" data-action="zoom-out" aria-label="Verkleinern"><span data-icon="minus"></span></button><output id="zoomValue" aria-label="Zoom">100 %</output><button class="icon-button" data-action="zoom-in" aria-label="Vergrößern"><span data-icon="plus"></span></button><span class="control-divider"></span><button class="icon-button" data-action="fit" aria-label="Alles anzeigen" title="Alles anzeigen"><span data-icon="maximize"></span></button><span class="control-divider"></span><button id="undoButton" class="icon-button" data-action="undo" aria-label="Rückgängig" title="Rückgängig (Strg+Z)" disabled><span data-icon="undo"></span></button><button id="redoButton" class="icon-button" data-action="redo" aria-label="Wiederholen" title="Wiederholen (Strg+Umschalt+Z)" disabled><span data-icon="redo"></span></button>
+            </div>
+            <section class="add-menu" id="addMenu" aria-label="Bausteine hinzufügen" hidden>
+              <header><h2>Baustein hinzufügen</h2><button class="icon-button" data-action="close-add" aria-label="Bausteinauswahl schließen"><span data-icon="close"></span></button></header>
+              <button data-action="add-category"><span data-icon="folder"></span><span><strong>Kategorie</strong><small>Kanäle zusammenfassen</small></span><span data-icon="plus"></span></button>
+              <button data-action="add-text"><span data-icon="hash"></span><span><strong>Textkanal</strong><small>Unterhaltung und Informationen</small></span><span data-icon="plus"></span></button>
+              <button data-action="add-voice"><span data-icon="voice"></span><span><strong>Sprachkanal</strong><small>Ein Platz zum Zusammenkommen</small></span><span data-icon="plus"></span></button>
+              <button data-action="add-role"><span data-icon="shield"></span><span><strong>Rolle</strong><small>Zugriff auf Kanäle festlegen</small></span><span data-icon="plus"></span></button>
+              <footer><button class="text-button" data-action="template">Community-Vorlage laden</button></footer>
+            </section>
+            <aside class="inspector" id="inspector" aria-label="Eigenschaften bearbeiten" hidden></aside>
+          </div>
+          <footer class="editor-footer"><span id="structureSummary"></span><span id="saveState">Lade Entwurf …</span></footer>
+        </div>
+        <div class="builder-note"><span data-icon="info"></span><span id="builderNote">Du bearbeitest einen lokalen Entwurf. Auf Discord wird nichts verändert.</span><button class="text-button" data-action="export">JSON exportieren<span data-icon="download"></span></button></div>
+        <p class="inline-error" id="builderError" role="alert" hidden></p>
+      </section>
+
+      <section id="page-modules" class="page" hidden>
+        <div class="page-heading"><div><h1>Module</h1><p>Die Funktionen deiner Community an einem Ort.</p></div></div>
+        <div class="notice"><span data-icon="info"></span><p>Verifizierung, Tickets und Sprachkanäle werden über die Server-Struktur eingerichtet. Die Übersicht beschreibt die vorhandenen Bot-Funktionen.</p></div>
+        <div class="module-grid" id="moduleGrid"></div>
+      </section>
+
+      <section id="page-settings" class="page settings-page" hidden>
+        <div class="page-heading"><div><h1>Bot-Verbindung</h1><p>Verbinde deinen Discord-Bot mit Novacord.</p></div></div>
+        <div class="settings-layout">
+          <form id="credentialsForm" class="settings-panel">
+            <header><span data-icon="bot"></span><h2>Zugangsdaten</h2></header>
+            <div class="panel-body">
+              <label for="botToken">Bot-Token</label><div class="password-field"><input id="botToken" type="password" autocomplete="off" placeholder="Bot-Token eingeben" spellcheck="false"><button type="button" class="icon-button" data-action="show-token" aria-label="Token anzeigen"><span data-icon="eye"></span></button></div><p class="field-hint" id="tokenHint">Das Token findest du im Discord Developer Portal unter „Bot“.</p>
+              <label for="appId">Application-ID</label><input id="appId" inputmode="numeric" pattern="[0-9]{5,24}" placeholder="Application-ID eingeben" autocomplete="off"><p class="field-hint">Die ID deiner Anwendung unter „General Information“.</p>
+              <label for="botStatus">Bot-Status</label><input id="botStatus" maxlength="128" placeholder="Optionaler Status-Text">
+              <p class="inline-error" id="credentialsError" role="alert" hidden></p>
+            </div>
+            <footer><span>Speichern und anschließend verbinden.</span><button id="saveCredentials" class="button primary" type="submit">Zugangsdaten speichern</button></footer>
+          </form>
+          <aside class="settings-help"><h2>Dein Bot, dein Server.</h2><p>Nutze ein Bot-Token, keinen Discord-Nutzer-Token. Novacord liest anschließend die Server aus, auf denen dein Bot Mitglied ist.</p><a class="button" href="https://discord.com/developers/applications" target="_blank" rel="noopener noreferrer">Developer Portal<span data-icon="external"></span></a><div class="settings-status"><h3>Verbindungsstatus</h3><p id="settingsStatus">Wird geprüft …</p><button class="button primary" id="connectBot" data-action="connect">Mit Discord verbinden</button><button class="text-button" data-action="refresh">Erneut prüfen</button></div></aside>
+        </div>
+      </section>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialogTitle"><header><h2 id="dialogTitle"></h2><button class="icon-button" data-action="close-dialog" aria-label="Dialog schließen"><span data-icon="close"></span></button></header><div id="dialogBody" class="dialog-body"></div><footer id="dialogFooter"></footer></dialog>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script nonce="{{STUDIO_TOKEN}}">{{JS_CONTENT}}</script>
+</body>
+</html>
