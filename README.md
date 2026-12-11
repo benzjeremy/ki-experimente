@@ -2,9 +2,9 @@
 
 # 🧠 KI-Projekte
 
-**Apps, Tools und Bots, entwickelt mit künstlicher Intelligenz als Teampartner.**
+**Experimente mit KI: Apps, Tools und Bots, entstanden aus der Frage „Was kann ich mit KI bauen?“**
 
-Sechs Projekte, ein Ort: von der Android-App über Desktop-Programme bis zum Discord-Bot.
+Sechs Testprojekte, ein Ort: von der Android-App über Desktop-Programme bis zum Discord-Bot.
 Komplett Open Source, werbefrei und ohne Tracking.
 
 ![Projekte](https://img.shields.io/badge/Projekte-6-8b5cf6?style=for-the-badge)
@@ -17,14 +17,16 @@ Komplett Open Source, werbefrei und ohne Tracking.
 
 ## 📦 Überblick
 
+> **Hinweis:** Alle Projekte hier sind Experimente. Keines davon ist fertig, und sie werden aktuell nicht aktiv weiterentwickelt. Sie zeigen, wie weit man mit KI-gestützter Entwicklung in kurzer Zeit kommt, und laden zum Weiterbauen ein.
+
 | | Projekt | Was es macht | Plattform | Status |
 |---|---|---|---|---|
-| 📱 | [**Studyloop**](studyloop/) | Programmieren lernen, ohne Werbung und Paywall | Android · Web | 🟢 aktiv |
-| 🌌 | [**Media Screensaver**](media-screensaver/) | Bildschirmschoner mit Uhr, Spotify und Visualizer | Linux · Windows | 🟢 aktiv |
-| 🤖 | [**Novacord**](novacord/) | Discord-Bot, der einen Server komplett einrichtet | Discord | 🟡 früh |
-| 🗓️ | [**goatimtable**](goatimtable/) | Schneller WebUntis-Stundenplan für den PC | Linux · Windows | ⚪ abgeschlossen |
-| ⚡ | [**Docklite**](docklite/) | Docker-Verwaltung als winzige Portainer-Alternative | Linux · Windows | ⚪ abgeschlossen |
-| ☀️ | [**Wetter**](wetter-site/) | Wetter-App mit Solarertrag-Prognose | Android | ⚪ abgeschlossen |
+| 📱 | [**Studyloop**](studyloop/) | Programmieren lernen, ohne Werbung und Paywall | Android · Web | 🧪 Experiment |
+| 🌌 | [**Media Screensaver**](media-screensaver/) | Bildschirmschoner mit Uhr, Spotify und Visualizer | Linux · Windows | 🧪 Experiment |
+| 🤖 | [**Novacord**](novacord/) | Discord-Bot, der einen Server komplett einrichtet | Discord | 🧪 Experiment |
+| 🗓️ | [**goatimtable**](goatimtable/) | Schneller WebUntis-Stundenplan für den PC | Linux · Windows | 🧪 Experiment |
+| ⚡ | [**Docklite**](docklite/) | Docker-Verwaltung als winzige Portainer-Alternative | Linux · Windows | 🧪 Experiment |
+| ☀️ | [**Wetter**](wetter-site/) | Wetter-App mit Solarertrag-Prognose | Android | 🧪 Experiment |
 
 ---
 
@@ -66,7 +68,7 @@ Komplett Open Source, werbefrei und ohne Tracking.
 
 ## 🤝 Mitmachen
 
-Alle Projekte stehen unter der **GNU GPLv3**. Forken, verbessern und weiterentwickeln ist ausdrücklich erwünscht.
+Alle Projekte stehen unter der **GNU GPLv3**. Da keines fertig ist, gibt es überall noch viel zu tun: Forken, verbessern und weiterentwickeln ist ausdrücklich erwünscht.
 Jeder Ordner enthält den vollständigen Quellcode samt Entwicklungsverlauf und eine eigene Anleitung zum Bauen.
 
 <div align="center">
